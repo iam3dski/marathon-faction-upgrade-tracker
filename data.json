@@ -33,22 +33,375 @@
       "faction": "cyberacme",
       "name": "CE Tactical Sidearm",
       "level": 1,
-      "category": "Weapon",
+      "rank": 2,
+      "rarity": "standard",
+      "category": "Loadout",
       "icon": "🔫",
       "credits": 2000,
       "costs": {}
     },
     {
-      "id": "cyac_example_2",
+      "id": "cyac_overrun_ar_2",
       "faction": "cyberacme",
-      "name": "Example Upgrade",
+      "name": "Overrun AR",
+      "level": 2,
+      "rank": 15,
+      "rarity": "enhanced",
+      "category": "Loadout",
+      "icon": "🔫",
+      "credits": 4000,
+      "costs": {
+        "cetinite_rods": 2,
+        "dynamic_compounds": 6
+      }
+    },
+    {
+      "id": "cyac_sidearm_3",
+      "faction": "cyberacme",
+      "name": "CE Tactical Sidearm",
+      "level": 3,
+      "rank": 25,
+      "rarity": "enhanced",
+      "category": "Weapons",
+      "icon": "🔫",
+      "credits": 7500,
+      "costs": {
+        "deimosite_rods": 7,
+        "unstable_diode": 15
+      }
+    },
+    {
+      "id": "cyac_patch_kit_1",
+      "faction": "cyberacme",
+      "name": "Patch Kit & Shield Charge",
       "level": 1,
-      "category": "Storage",
+      "rank": 3,
+      "rarity": "enhanced",
+      "category": "Consumables",
+      "icon": "🧪",
+      "credits": 2000,
+      "costs": {}
+    },
+    {
+      "id": "cyac_cardio_kick_2",
+      "faction": "cyberacme",
+      "name": "Cardio Kick",
+      "level": 2,
+      "rank": 28,
+      "rarity": "deluxe",
+      "category": "Consumables",
+      "icon": "🧪",
+      "credits": 7500,
+      "costs": {
+        "cetinite_rods": 2,
+        "dynamic_compounds": 6
+      }
+    },
+    {
+      "id": "cyac_backpack_1",
+      "faction": "cyberacme",
+      "name": "8XS Sneak Pack",
+      "level": 1,
+      "rank": 5,
+      "rarity": "enhanced",
+      "category": "Backpack",
+      "icon": "🎒",
+      "credits": 4000,
+      "costs": {}
+    },
+    {
+      "id": "cyac_backpack_2",
+      "faction": "cyberacme",
+      "name": "16XS Sneak Pack",
+      "level": 2,
+      "rank": 20,
+      "rarity": "deluxe",
+      "category": "Backpack",
+      "icon": "🎒",
+      "credits": 7500,
+      "costs": {
+        "neural_insulation": 1,
+        "volatile_compounds": 3
+      }
+    },
+    {
+      "id": "cyac_smoke_grenade_1",
+      "faction": "cyberacme",
+      "name": "Smoke Grenade",
+      "level": 1,
+      "rank": 8,
+      "rarity": "standard",
+      "category": "Equipment",
+      "icon": "💣",
+      "credits": 4000,
+      "costs": {
+        "unstable_diode": 10
+      }
+    },
+    {
+      "id": "cyac_implants_1",
+      "faction": "cyberacme",
+      "name": "Balancing Act",
+      "level": 1,
+      "rank": 7,
+      "rarity": "standard",
+      "category": "Implants",
+      "icon": "🦾",
+      "credits": 4000,
+      "costs": {}
+    },
+    {
+      "id": "cyac_implants_2",
+      "faction": "cyberacme",
+      "name": "Implants (Sleight of Hand & Balancing Act)",
+      "level": 2,
+      "rank": 12,
+      "rarity": "enhanced",
+      "category": "Implants",
+      "icon": "🦾",
+      "credits": 4000,
+      "costs": {
+        "dynamic_compounds": 7,
+        "unstable_diode": 11
+      }
+    },
+    {
+      "id": "cyac_implants_3",
+      "faction": "cyberacme",
+      "name": "Implants (Sleight of Hand & Balancing Act)",
+      "level": 3,
+      "rank": 25,
+      "rarity": "deluxe",
+      "category": "Implants",
+      "icon": "🦾",
+      "credits": 7500,
+      "costs": {
+        "cetinite_rods": 9,
+        "dynamic_compounds": 6
+      }
+    },
+    {
+      "id": "cyac_shield_1",
+      "faction": "cyberacme",
+      "name": "Protector V1",
+      "level": 1,
+      "rank": 8,
+      "rarity": "enhanced",
+      "category": "Shield",
+      "icon": "🛡️",
+      "credits": 7500,
+      "costs": {}
+    },
+    {
+      "id": "cyac_shield_2",
+      "faction": "cyberacme",
+      "name": "Protector V2",
+      "level": 2,
+      "rank": 23,
+      "rarity": "deluxe",
+      "category": "Shield",
+      "icon": "🛡️",
+      "credits": 7500,
+      "costs": {
+        "neural_insulation": 1,
+        "cetinite_rods": 3
+      }
+    },
+    {
+      "id": "cyac_core_1",
+      "faction": "cyberacme",
+      "name": "Random Enhanced Core",
+      "level": 1,
+      "rank": 9,
+      "rarity": "enhanced",
+      "category": "Core",
+      "icon": "⚙️",
+      "credits": 4000,
+      "costs": {
+        "deimosite_rods": 6
+      }
+    },
+    {
+      "id": "cyac_boost_reroll_1",
+      "faction": "cyberacme",
+      "name": "Boost Reroll",
+      "level": 1,
+      "rank": 20,
+      "category": "Expedition",
+      "icon": "🔄",
+      "credits": 7500,
+      "costs": {
+        "cetinite_rods": 4,
+        "dynamic_compounds": 10
+      }
+    },
+    {
+      "id": "cyac_boost_reroll_2",
+      "faction": "cyberacme",
+      "name": "Boost Reroll",
+      "level": 2,
+      "rank": 30,
+      "category": "Expedition",
+      "icon": "🔄",
+      "credits": 12000,
+      "costs": {
+        "neural_insulation": 1,
+        "volatile_compounds": 2
+      }
+    },
+    {
+      "id": "cyac_vault_expansion_1",
+      "faction": "cyberacme",
+      "name": "Expansion (+8 Rows)",
+      "level": 1,
+      "rank": 8,
+      "category": "Vault",
       "icon": "📦",
+      "credits": 4000,
+      "costs": {}
+    },
+    {
+      "id": "cyac_vault_expansion_2",
+      "faction": "cyberacme",
+      "name": "Expansion (+8 Rows)",
+      "level": 2,
+      "rank": 14,
+      "category": "Vault",
+      "icon": "📦",
+      "credits": 4000,
+      "costs": {
+        "deimosite_rods": 15
+      }
+    },
+    {
+      "id": "cyac_vault_expansion_3",
+      "faction": "cyberacme",
+      "name": "Expansion (+8 Rows)",
+      "level": 3,
+      "rank": 18,
+      "category": "Vault",
+      "icon": "📦",
+      "credits": 7500,
+      "costs": {
+        "cetinite_rods": 3
+      }
+    },
+    {
+      "id": "cyac_vault_expansion_4",
+      "faction": "cyberacme",
+      "name": "Expansion (+4 Rows)",
+      "level": 4,
+      "rank": 24,
+      "category": "Vault",
+      "icon": "📦",
+      "credits": 12000,
+      "costs": {
+        "volatile_compounds": 5
+      }
+    },
+    {
+      "id": "cyac_vault_expansion_5",
+      "faction": "cyberacme",
+      "name": "Expansion (+4 Rows)",
+      "level": 5,
+      "rank": 30,
+      "category": "Vault",
+      "icon": "📦",
+      "credits": 12000,
+      "costs": {
+        "neural_insulation": 1,
+        "cetinite_rods": 2
+      }
+    },
+    {
+      "id": "cyac_informant_1",
+      "faction": "cyberacme",
+      "name": "INFORMANT.EXE (+50%)",
+      "level": 1,
+      "rank": 1,
+      "category": "Function",
+      "icon": "💾",
+      "credits": 1000,
+      "costs": {}
+    },
+    {
+      "id": "cyac_informant_2",
+      "faction": "cyberacme",
+      "name": "INFORMANT.EXE (+50%)",
+      "level": 2,
+      "rank": 19,
+      "category": "Function",
+      "icon": "💾",
+      "credits": 4000,
+      "costs": {
+        "volatile_compounds": 3,
+        "deimosite_rods": 10
+      }
+    },
+    {
+      "id": "cyac_credit_limit_1",
+      "faction": "cyberacme",
+      "name": "Credit Limit (+25K)",
+      "level": 1,
+      "rank": 4,
+      "category": "Inventory",
+      "icon": "💰",
+      "credits": 2000,
+      "costs": {}
+    },
+    {
+      "id": "cyac_credit_limit_2",
+      "faction": "cyberacme",
+      "name": "Credit Limit (+75K)",
+      "level": 2,
+      "rank": 12,
+      "category": "Inventory",
+      "icon": "💰",
       "credits": 5000,
       "costs": {
-        "unstable_diode": 10,
-        "deimosite_rods": 5
+        "dynamic_compounds": 12
+      }
+    },
+    {
+      "id": "cyac_credit_limit_3",
+      "faction": "cyberacme",
+      "name": "Credit Limit (+150K)",
+      "level": 3,
+      "rank": 16,
+      "category": "Inventory",
+      "icon": "💰",
+      "credits": 7500,
+      "costs": {
+        "volatile_compounds": 2,
+        "unstable_diode": 12
+      }
+    },
+    {
+      "id": "cyac_credit_limit_4",
+      "faction": "cyberacme",
+      "name": "Credit Limit (+700K)",
+      "level": 4,
+      "rank": 22,
+      "category": "Inventory",
+      "icon": "💰",
+      "credits": 10000,
+      "costs": {
+        "cetinite_rods": 10,
+        "unstable_diode": 20
+      }
+    },
+    {
+      "id": "cyac_credit_limit_5",
+      "faction": "cyberacme",
+      "name": "Credit Limit (+9000K)",
+      "level": 5,
+      "rank": 27,
+      "category": "Inventory",
+      "icon": "💰",
+      "credits": 12000,
+      "costs": {
+        "neural_insulation": 1,
+        "volatile_compounds": 12
       }
     }
   ]
