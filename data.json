@@ -1,3 +1,32 @@
+{
+  "factions": [
+    { "id": "cyberacme", "name": "CyberAcme", "color": "#4caf50" },
+    { "id": "nucaloric", "name": "Nucaloric", "color": "#e91e63" },
+    { "id": "traxus", "name": "Traxus", "color": "#e67e22" },
+    { "id": "mida", "name": "MIDA", "color": "#9b59b6" },
+    { "id": "arachne", "name": "Arachne", "color": "#e74c3c" },
+    { "id": "sekiguchi", "name": "Sekiguchi", "color": "#00bcd4" }
+  ],
+  "components": [
+    { "id": "unstable_diode", "name": "Unstable Diode", "rarity": "common" },
+    { "id": "unstable_gel", "name": "Unstable Gel", "rarity": "common" },
+    { "id": "unstable_gunmetal", "name": "Unstable Gunmetal", "rarity": "common" },
+    { "id": "altered_wire", "name": "Altered Wire", "rarity": "enhanced" },
+    { "id": "deimosite_rods", "name": "Deimosite Rods", "rarity": "enhanced" },
+    { "id": "dermachem_pack", "name": "Dermachem Pack", "rarity": "enhanced" },
+    { "id": "drone_resin", "name": "Drone Resin", "rarity": "enhanced" },
+    { "id": "dynamic_compounds", "name": "Dynamic Compounds", "rarity": "enhanced" },
+    { "id": "fractal_circuit", "name": "Fractal Circuit", "rarity": "enhanced" },
+    { "id": "anomalous_wire", "name": "Anomalous Wire", "rarity": "deluxe" },
+    { "id": "biomata_resin", "name": "Biomata Resin", "rarity": "deluxe" },
+    { "id": "cetinite_rods", "name": "Cetinite Rods", "rarity": "deluxe" },
+    { "id": "neurochem_pack", "name": "Neurochem Pack", "rarity": "deluxe" },
+    { "id": "paradox_circuit", "name": "Paradox Circuit", "rarity": "deluxe" },
+    { "id": "volatile_compounds", "name": "Volatile Compounds", "rarity": "deluxe" },
+    { "id": "enzyme_replicator", "name": "Enzyme Replicator", "rarity": "superior" },
+    { "id": "neural_insulation", "name": "Neural Insulation", "rarity": "superior" },
+    { "id": "predictive_framework", "name": "Predictive Framework", "rarity": "superior" }
+  ],
 "upgrades": [
     {
       "id": "cyac_sidearm_1",
@@ -402,3 +431,4 @@
       }
     }
   ]
+}
