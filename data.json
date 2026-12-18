@@ -429,6 +429,260 @@
         "neural_insulation": 1,
         "volatile_compounds": 12
       }
+    },
+  {
+      "id": "nuca_weapons_1",
+      "faction": "nucaloric",
+      "group": "nuca_weapons",
+      "name": "V11 Punch",
+      "level": 1,
+      "rank": 1,
+      "rarity": "standard",
+      "category": "Weapons",
+      "icon": "🔫",
+      "credits": 1000,
+      "costs": {}
+    },
+    {
+      "id": "nuca_weapons_2",
+      "faction": "nucaloric",
+      "group": "nuca_weapons",
+      "name": "V22 Volt Thrower",
+      "level": 2,
+      "rank": 10,
+      "rarity": "enhanced",
+      "category": "Weapons",
+      "icon": "🔫",
+      "credits": 5000,
+      "costs": {
+        "neurochem_pack": 4,
+        "fractal_circuit": 11
+      }
+    },
+    {
+      "id": "nuca_weapons_3",
+      "faction": "nucaloric",
+      "group": "nuca_weapons",
+      "name": "V11 Punch",
+      "level": 3,
+      "rank": 19,
+      "rarity": "enhanced",
+      "category": "Weapons",
+      "icon": "🔫",
+      "credits": 5000,
+      "costs": {
+        "paradox_circuit": 5,
+        "fractal_circuit": 13
+      }
+    },
+    {
+      "id": "nuca_weapons_4",
+      "faction": "nucaloric",
+      "group": "nuca_weapons",
+      "name": "V22 Volt Thrower",
+      "level": 4,
+      "rank": 28,
+      "rarity": "deluxe",
+      "category": "Weapons",
+      "icon": "🔫",
+      "credits": 7500,
+      "costs": {
+        "paradox_circuit": 6,
+        "dermachem_pack": 13
+      }
+    },
+    {
+      "id": "nuca_shield_1",
+      "faction": "nucaloric",
+      "group": "nuca_shield",
+      "name": "Protector V1",
+      "level": 1,
+      "rank": 5,
+      "rarity": "enhanced",
+      "category": "Shield",
+      "icon": "🛡️",
+      "credits": 4000,
+      "costs": {}
+    },
+    {
+      "id": "nuca_shield_2",
+      "faction": "nucaloric",
+      "group": "nuca_shield",
+      "name": "Protector V2",
+      "level": 2,
+      "rank": 20,
+      "rarity": "deluxe",
+      "category": "Shield",
+      "icon": "🛡️",
+      "credits": 7500,
+      "costs": {
+        "neural_insulation": 1,
+        "paradox_circuit": 6
+      },
+      {
+      "id": "nuca_consumables_1",
+      "faction": "nucaloric",
+      "group": "nuca_consumables",
+      "name": "Patch Kit & Shield Charge",
+      "level": 1,
+      "rank": 3,
+      "rarity": "enhanced",
+      "category": "Consumables",
+      "icon": "🧪",
+      "credits": 2000,
+      "costs": {}
+    },
+    {
+      "id": "nuca_consumables_2",
+      "faction": "nucaloric",
+      "group": "nuca_consumables",
+      "name": "Signal Jammer",
+      "level": 2,
+      "rank": 23,
+      "rarity": "enhanced",
+      "category": "Consumables",
+      "icon": "🧪",
+      "credits": 4000,
+      "costs": {
+        "fractal_circuit": 18,
+        "dermachem_pack": 15
+      }
+    },
+    {
+      "id": "nuca_consumables_3",
+      "faction": "nucaloric",
+      "group": "nuca_consumables",
+      "name": "Advanced Patch Kit & Shield Charge",
+      "level": 3,
+      "rank": 25,
+      "rarity": "deluxe",
+      "category": "Consumables",
+      "icon": "🧪",
+      "credits": 7500,
+      "costs": {
+        "paradox_circuit": 6,
+        "unstable_diode": 22
+      }
+    },
+    {
+      "id": "nuca_equipment_1",
+      "faction": "nucaloric",
+      "name": "Hack Grenade",
+      "level": 1,
+      "rank": 7,
+      "rarity": "enhanced",
+      "category": "Equipment",
+      "icon": "💣",
+      "credits": 2000,
+      "costs": {
+        "dermachem_pack": 12,
+        "unstable_diode": 14
+      },
+      {
+      "id": "nuca_implants_1",
+      "faction": "nucaloric",
+      "group": "nuca_implants",
+      "name": "Panic Response",
+      "level": 1,
+      "rank": 12,
+      "rarity": "standard",
+      "category": "Implants",
+      "icon": "🦾",
+      "credits": 2000,
+      "costs": {
+        "unstable_diode": 25
+      }
+    },
+    {
+      "id": "nuca_implants_2",
+      "faction": "nucaloric",
+      "group": "nuca_implants",
+      "name": "Implants (Overclocked Cooling & Panic Response)",
+      "level": 2,
+      "rank": 21,
+      "rarity": "enhanced",
+      "category": "Implants",
+      "icon": "🦾",
+      "credits": 4000,
+      "costs": {
+        "dermachem_pack": 12,
+        "unstable_diode": 18
+      }
+    },
+    {
+      "id": "nuca_implants_3",
+      "faction": "nucaloric",
+      "group": "nuca_implants",
+      "name": "Implants (Overclocked Cooling & Panic Response)",
+      "level": 3,
+      "rank": 30,
+      "rarity": "deluxe",
+      "category": "Implants",
+      "icon": "🦾",
+      "credits": 7500,
+      "costs": {
+        "neurochem_pack": 7,
+        "fractal_circuit": 6
+      }
+    },
+    {
+      "id": "nuca_backpack_1",
+      "faction": "nucaloric",
+      "name": "8XS Base Pack",
+      "level": 1,
+      "rank": 14,
+      "rarity": "enhanced",
+      "category": "Backpack",
+      "icon": "🎒",
+      "credits": 4000,
+      "costs": {
+        "neurochem_pack": 3,
+        "fractal_circuit": 5
+      }
+    },
+    {
+      "id": "nuca_core_1",
+      "faction": "nucaloric",
+      "name": "Random Enhanced Core",
+      "level": 1,
+      "rank": 17,
+      "rarity": "enhanced",
+      "category": "Core",
+      "icon": "⚙️",
+      "credits": 4000,
+      "costs": {
+        "dermachem_pack": 8,
+        "unstable_diode": 16
+      },
+      {
+      "id": "nuca_boost_reroll_1",
+      "faction": "nucaloric",
+      "group": "nuca_boost_reroll",
+      "name": "Boost Reroll",
+      "level": 1,
+      "rank": 20,
+      "category": "Expedition",
+      "icon": "🔄",
+      "credits": 7500,
+      "costs": {
+        "paradox_circuit": 4,
+        "dermachem_pack": 10
+      }
+    },
+    {
+      "id": "nuca_boost_reroll_2",
+      "faction": "nucaloric",
+      "group": "nuca_boost_reroll",
+      "name": "Boost Reroll",
+      "level": 2,
+      "rank": 30,
+      "category": "Expedition",
+      "icon": "🔄",
+      "credits": 12000,
+      "costs": {
+        "neural_insulation": 1,
+        "neurochem_pack": 8
+      }
     }
   ]
 }
