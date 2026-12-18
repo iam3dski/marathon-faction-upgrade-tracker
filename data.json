@@ -518,6 +518,7 @@
       "costs": {
         "neural_insulation": 1,
         "paradox_circuit": 6
+      }
       },
       {
       "id": "nuca_consumables_1",
@@ -577,6 +578,7 @@
       "costs": {
         "dermachem_pack": 12,
         "unstable_diode": 14
+      }
       },
       {
       "id": "nuca_implants_1",
@@ -653,6 +655,7 @@
       "costs": {
         "dermachem_pack": 8,
         "unstable_diode": 16
+      }
       },
       {
       "id": "nuca_boost_reroll_1",
