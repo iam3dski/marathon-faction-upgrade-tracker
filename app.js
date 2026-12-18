@@ -196,7 +196,27 @@ function renderUpgrades() {
     `;
 
     card.addEventListener("click", () => {
-      state.purchased[u.id] = !state.purchased[u.id];
+      const nextValue = !state.purchased[u.id];
+
+      if (u.group) {
+        const siblings = appData.upgrades.filter(
+          item => item.faction === u.faction && item.group === u.group
+        );
+        if (nextValue) {
+          // Checking a level also checks all lower levels in the same group
+          siblings
+            .filter(item => item.level <= u.level)
+            .forEach(item => (state.purchased[item.id] = true));
+        } else {
+          // Unchecking a level also unchecks all higher levels in the same group
+          siblings
+            .filter(item => item.level >= u.level)
+            .forEach(item => (state.purchased[item.id] = false));
+        }
+      } else {
+        state.purchased[u.id] = nextValue;
+      }
+
       saveState();
       renderSummary();
       renderUpgrades();
