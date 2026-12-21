@@ -686,6 +686,283 @@
         "neural_insulation": 1,
         "neurochem_pack": 8
       }
+    },
+  {
+      "id": "trax_weapons_1",
+      "faction": "traxus",
+      "group": "trax_weapons",
+      "name": "D54 Battle Pistol",
+      "level": 1,
+      "rank": 1,
+      "rarity": "standard",
+      "category": "Weapons",
+      "icon": "🔫",
+      "credits": 2000,
+      "costs": {}
+    },
+    {
+      "id": "trax_weapons_2",
+      "faction": "traxus",
+      "group": "trax_weapons",
+      "name": "D54 Battle Pistol",
+      "level": 2,
+      "rank": 16,
+      "rarity": "enhanced",
+      "category": "Weapons",
+      "icon": "🔫",
+      "credits": 7500,
+      "costs": {
+        "volatile_compounds": 4,
+        "altered_wire": 11
+      }
+    },
+    {
+      "id": "trax_consumables_1",
+      "faction": "traxus",
+      "group": "trax_consumables",
+      "name": "Patch Kit & Shield Charge",
+      "level": 1,
+      "rank": 3,
+      "rarity": "enhanced",
+      "category": "Consumables",
+      "icon": "🧪",
+      "credits": 2000,
+      "costs": {}
+    },
+    {
+      "id": "trax_consumables_2",
+      "faction": "traxus",
+      "group": "trax_consumables",
+      "name": "Advanced Mechanic's Kit",
+      "level": 2,
+      "rank": 16,
+      "rarity": "enhanced",
+      "category": "Consumables",
+      "icon": "🧪",
+      "credits": 4000,
+      "costs": {
+        "dynamic_compounds": 14,
+        "altered_wire": 11
+      }
+    },
+    {
+      "id": "trax_consumables_3",
+      "faction": "traxus",
+      "group": "trax_consumables",
+      "name": "Advanced Patch Kit & Shield Charge",
+      "level": 3,
+      "rank": 30,
+      "rarity": "deluxe",
+      "category": "Consumables",
+      "icon": "🧪",
+      "credits": 7500,
+      "costs": {
+        "volatile_compounds": 7,
+        "dynamic_compounds": 10
+      }
+    },
+    {
+      "id": "trax_implants_1",
+      "faction": "traxus",
+      "group": "trax_implants",
+      "name": "Neural Stabilizer",
+      "level": 1,
+      "rank": 5,
+      "rarity": "standard",
+      "category": "Implants",
+      "icon": "🦾",
+      "credits": 2000,
+      "costs": {
+        "unstable_gunmetal": 18
+      }
+    },
+    {
+      "id": "trax_implants_2",
+      "faction": "traxus",
+      "group": "trax_implants",
+      "name": "Implants (Neural Stabilizer & Back in Action)",
+      "level": 2,
+      "rank": 23,
+      "rarity": "enhanced",
+      "category": "Implants",
+      "icon": "🦾",
+      "credits": 4000,
+      "costs": {
+        "altered_wire": 14,
+        "unstable_gunmetal": 17
+      }
+    },
+  {
+      "id": "trax_m77_ar_1",
+      "faction": "traxus",
+      "group": "trax_m77_ar",
+      "name": "M77 Assault Rifle",
+      "level": 1,
+      "rank": 7,
+      "rarity": "enhanced",
+      "category": "Weapons",
+      "icon": "🔫",
+      "credits": 5000,
+      "costs": {
+        "dynamic_compounds": 14,
+        "unstable_gunmetal": 18
+      }
+    },
+    {
+      "id": "trax_m77_ar_2",
+      "faction": "traxus",
+      "group": "trax_m77_ar",
+      "name": "M77 Assault Rifle",
+      "level": 2,
+      "rank": 20,
+      "rarity": "deluxe",
+      "category": "Weapons",
+      "icon": "🔫",
+      "credits": 7500,
+      "costs": {
+        "predictive_framework": 1,
+        "anomalous_wire": 5
+      }
+    },
+    {
+      "id": "trax_equipment_1",
+      "faction": "traxus",
+      "group": "trax_equipment",
+      "name": "Ammo Crate",
+      "level": 1,
+      "rank": 12,
+      "rarity": "standard",
+      "category": "Equipment",
+      "icon": "💣",
+      "credits": 2000,
+      "costs": {
+        "dynamic_compounds": 6,
+        "unstable_gunmetal": 13
+      }
+    },
+    {
+      "id": "trax_equipment_2",
+      "faction": "traxus",
+      "group": "trax_equipment",
+      "name": "Enhanced Ammo Crate",
+      "level": 2,
+      "rank": 18,
+      "rarity": "enhanced",
+      "category": "Equipment",
+      "icon": "💣",
+      "credits": 7500,
+      "costs": {
+        "anomalous_wire": 2,
+        "dynamic_compounds": 5
+      }
+    },
+    {
+      "id": "trax_equipment_3",
+      "faction": "traxus",
+      "group": "trax_equipment",
+      "name": "Advanced Ammo Crate",
+      "level": 3,
+      "rank": 26,
+      "rarity": "deluxe",
+      "category": "Equipment",
+      "icon": "💣",
+      "credits": 7500,
+      "costs": {
+        "unstable_gunmetal": 21,
+        "anomalous_wire": 2
+      }
+    },
+    {
+      "id": "trax_shield_1",
+      "faction": "traxus",
+      "group": "trax_shield",
+      "name": "Protector V1",
+      "level": 1,
+      "rank": 9,
+      "rarity": "enhanced",
+      "category": "Shield",
+      "icon": "🛡️",
+      "credits": 4000,
+      "costs": {
+        "volatile_compounds": 3,
+        "altered_wire": 6
+      }
+    },
+    {
+      "id": "trax_shield_2",
+      "faction": "traxus",
+      "group": "trax_shield",
+      "name": "Protector V2",
+      "level": 2,
+      "rank": 28,
+      "rarity": "deluxe",
+      "category": "Shield",
+      "icon": "🛡️",
+      "credits": 7500,
+      "costs": {
+        "predictive_framework": 1,
+        "volatile_compounds": 5
+      }
+    },
+    {
+      "id": "trax_backpack_1",
+      "faction": "traxus",
+      "name": "8XS Base Pack",
+      "level": 1,
+      "rank": 14,
+      "rarity": "enhanced",
+      "category": "Backpack",
+      "icon": "🎒",
+      "credits": 4000,
+      "costs": {
+        "anomalous_wire": 4,
+        "dynamic_compounds": 5
+      }
+    },
+    {
+      "id": "trax_core_1",
+      "faction": "traxus",
+      "name": "Random Enhanced Core",
+      "level": 1,
+      "rank": 17,
+      "rarity": "enhanced",
+      "category": "Core",
+      "icon": "⚙️",
+      "credits": 4000,
+      "costs": {
+        "altered_wire": 9,
+        "dynamic_compounds": 6
+      }
+    },
+    {
+      "id": "trax_boost_reroll_1",
+      "faction": "traxus",
+      "group": "trax_boost_reroll",
+      "name": "Boost Reroll",
+      "level": 1,
+      "rank": 20,
+      "category": "Expedition",
+      "icon": "🔄",
+      "credits": 7500,
+      "costs": {
+        "volatile_compounds": 6,
+        "altered_wire": 10
+      }
+    },
+    {
+      "id": "trax_boost_reroll_2",
+      "faction": "traxus",
+      "group": "trax_boost_reroll",
+      "name": "Boost Reroll",
+      "level": 2,
+      "rank": 30,
+      "category": "Expedition",
+      "icon": "🔄",
+      "credits": 12000,
+      "costs": {
+        "predictive_framework": 1,
+        "anomalous_wire": 3
+      }
     }
   ]
 }
